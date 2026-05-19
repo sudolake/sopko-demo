@@ -1,0 +1,6 @@
+{
+  "name": "SOPKO legal",
+  "description": "Advokátska kancelária poskytujúca komplexný právny servis s viac ako 25-ročnou tradíciou.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
